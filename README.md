@@ -1,3 +1,15 @@
+### Cytometry In R
+
+- Location: Jena, Thuringia, Germany
+
+- My Favorite Fluorophore/Metal-Isotope: APC-Fire 810
+
+- Previous Coding Experience: very basic R, 
+
+- What I Hope to Get From This Course: A working workflow in R to get nice clusters and their likely cell type.
+
+
+
 ## Hi there 👋
 
 <!--
